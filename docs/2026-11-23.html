@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monday, 23 November 2026 · AI &amp; P&amp;C Insurance Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0E1A26; --muted:#5B6B77; --rule:#DDE2E0; --wash:#F1F3F2;
+    --marine:#1B4A6B; --ochre:#9A6B12; --oxblood:#6E2436;
+    --display:"Newsreader",Georgia,serif;
+    --body:"Inter",-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--wash);color:var(--ink);font-family:var(--body);
+       font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .sheet{max-width:760px;margin:0 auto;background:#fff;border-left:1px solid var(--rule);
+         border-right:1px solid var(--rule);min-height:100vh}
+  .pad{padding:0 40px}
+  @media(max-width:640px){.pad{padding:0 20px}body{font-size:16px}}
+  header{padding:40px 0 18px;border-bottom:3px double var(--ink);margin-bottom:0}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:1.6px;
+           text-transform:uppercase;color:var(--marine)}
+  h1{font-family:var(--display);font-weight:400;font-size:clamp(30px,6vw,44px);
+     line-height:1.08;margin:10px 0 8px;letter-spacing:-0.01em}
+  .meta{font-family:var(--mono);font-size:11px;color:var(--muted)}
+  .verdict{font-family:var(--display);font-size:clamp(20px,3.4vw,25px);line-height:1.45;
+           padding:28px 0;border-bottom:1px solid var(--rule)}
+  .verdict .label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:1.4px;
+                  text-transform:uppercase;color:var(--ochre);margin-bottom:10px}
+
+  /* the ladder: every mover indexed by segment and severity before you read on */
+  .ladder{padding:22px 0;border-bottom:1px solid var(--rule)}
+  .ladder a{display:flex;gap:14px;align-items:baseline;text-decoration:none;color:inherit;
+            padding:7px 0;border-bottom:1px dotted var(--rule)}
+  .ladder a:last-child{border-bottom:none}
+  .ladder a:hover .lt{border-bottom:1px solid var(--ochre)}
+  .lseg{font-family:var(--mono);font-size:10px;letter-spacing:1px;text-transform:uppercase;
+        color:var(--marine);width:104px;flex:none}
+  .lt{font-size:15px}
+  .meter{display:inline-flex;gap:3px;flex:none;transform:translateY(-1px)}
+  .meter i{width:8px;height:8px;background:#E3E6E4;display:block}
+  .meter i.on{background:var(--ochre)}
+
+  article{padding:34px 0;border-bottom:1px solid var(--rule)}
+  article h2{font-family:var(--display);font-weight:600;font-size:clamp(23px,4vw,30px);
+             line-height:1.2;margin:10px 0 14px;letter-spacing:-0.01em}
+  .tag{display:flex;gap:12px;align-items:center;font-family:var(--mono);font-size:10px;
+       letter-spacing:1.2px;text-transform:uppercase;color:var(--marine)}
+  .tag .src{color:var(--muted);letter-spacing:0.4px;text-transform:none}
+  .sowhat{border-left:3px solid var(--marine);padding:4px 0 4px 16px;margin:18px 0;
+          color:var(--marine)}
+  .sowhat b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:1.2px;
+            text-transform:uppercase;margin-bottom:3px}
+  .deeper{background:#FBFCFB;border:1px solid var(--rule);padding:20px;margin:18px 0}
+  .deeper b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:1.2px;
+            text-transform:uppercase;color:var(--ochre);margin-bottom:8px}
+  .next{font-family:var(--mono);font-size:12px;color:var(--muted);line-height:1.6}
+  .links{margin-top:16px;font-family:var(--mono);font-size:12px}
+  .links a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ochre);
+           margin-right:18px}
+  .links a:hover{background:#FBF4E6}
+  section.block{padding:30px 0;border-bottom:1px solid var(--rule)}
+  section.block > b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:1.4px;
+                    text-transform:uppercase;margin-bottom:14px}
+  .reg > b{color:var(--oxblood)} .rad > b{color:var(--muted)}
+  .line{font-size:15px;padding:6px 0}
+  .line a{font-family:var(--mono);font-size:10px;color:var(--muted);text-decoration:none}
+  .line a:hover{color:var(--ink)}
+  .close{background:var(--ink);color:#fff;padding:34px 40px;margin-top:0}
+  .close b{font-family:var(--mono);font-size:11px;letter-spacing:1.4px;text-transform:uppercase;
+           color:#8FA9BC;display:block;margin-bottom:10px}
+  .close p{font-family:var(--display);font-size:22px;line-height:1.4;margin:0}
+  footer{padding:26px 0 50px;font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.8}
+  footer a{color:var(--marine)}
+  a:focus-visible{outline:2px solid var(--ochre);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="pad">
+    <header>
+      <div class="eyebrow">AI &amp; P&amp;C Insurance · Daily Brief</div>
+      <h1>Monday, 23 November 2026</h1>
+      <div class="meta">34 sources scanned · 34 qualified · 6 movers · generated 17:33 EST</div>
+    </header>
+
+    <div class="verdict"><span class="label">The verdict</span>Automated analysis was unavailable for this run, so this is the ranked source list without commentary.</div>
+
+    <nav class="ladder" aria-label="Today's movers">
+      <a href="#item-1">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Gradient AI launches Sentinel lab-data tool for group health underwriting</span>
+      </a>
+      <a href="#item-2">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">AI’s underwriting payoff could take years to emerge: Munich Re - Intelligent Insurer</span>
+      </a>
+      <a href="#item-3">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Travel Insurance Leads Insurers' AI Automation Readiness - Wisevoter</span>
+      </a>
+      <a href="#item-4">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Loblaw Adds Ability to Shop Via Meta's Muse AI Agent - Progressive Grocer</span>
+      </a>
+      <a href="#item-5">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">AI-driven cyber risks reshape underwriting practices in India’s cyber insurance market: Deloitte India - The T</span>
+      </a>
+      <a href="#item-6">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">AI must not turn wholesale brokers into order takers, warns Sompo's Jon Monks - Insurance Business</span>
+      </a>
+    </nav>
+
+    <article id="item-1">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Insurtech Insights</span>
+      </div>
+      <h2>Gradient AI launches Sentinel lab-data tool for group health underwriting</h2>
+      <p>Gradient AI has launched Sentinel, an add-on to its SAIL platform that uses lab results to flag potentially high-cost conditions for group health underwriters. The post Gradient AI launches Sentinel lab-data tool for gro</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Gradient AI has launched Sentinel, an add-on to its SAIL platform that uses lab results to flag potentially high-cost conditions for group health underwriters. The post Gradient AI launches Sentinel lab-data tool for group health underwriting appeared first on Insurtech Insights .</div>
+      <div class="links">
+        <a href="https://www.insurtechinsights.com/news/gradient-ai-launches-sentinel-lab-data-tool-for-group-health-underwriting/7566" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Gradient%20AI%20launches%20Sentinel%20lab-data%20tool%20for%20group%20health%20underwriting%22%0AInsurtech%20Insights%20%7C%20https%3A%2F%2Fwww.insurtechinsights.com%2Fnews%2Fgradient-ai-launches-sentinel-lab-data-tool-for-group-health-underwriting%2F7566%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-2">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Intelligent Insurer</span>
+      </div>
+      <h2>AI’s underwriting payoff could take years to emerge: Munich Re - Intelligent Insurer</h2>
+      <p>AI’s underwriting payoff could take years to emerge: Munich Re Intelligent Insurer</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>AI’s underwriting payoff could take years to emerge: Munich Re Intelligent Insurer</div>
+      <div class="links">
+        <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3VxVGRsVGRKeGhrTW84ZVlSeEVjcDF5Nlg5U1RrdGdZTjZKY2F4eXAxcF9Wb2pjbEV1UHM2NVN5V0JkZ21GVkxwNW13NXQ5a3ZtU2RZSlpmY3ZqaHE2dk1NR0wyeDNQVGh3Q0JjUUpJSjJyYmZRMUE4dnE3M3gyUHNHeTZmUGpvTFkyNTZ4NEo4ZkpNZ0ZQcWpQaw?oc=5" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22AI%E2%80%99s%20underwriting%20payoff%20could%20take%20years%20to%20emerge%3A%20Munich%20Re%20-%20Intelligent%20Insurer%22%0AIntelligent%20Insurer%20%7C%20https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMimwFBVV95cUxOZ3VxVGRsVGRKeGhrTW84ZVlSeEVjcDF5Nlg5U1RrdGdZTjZKY2F4eXAxcF9Wb2pjbEV1UHM2NVN5V0JkZ21GVkxwNW13NXQ5a3ZtU2RZSlpmY3ZqaHE2dk1NR0wyeDNQVGh3Q0JjUUpJSjJyYmZRMUE4dnE3M3gyUHNHeTZmUGpvTFkyNTZ4NEo4ZkpNZ0ZQcWpQaw%3Foc%3D5%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-3">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Wisevoter</span>
+      </div>
+      <h2>Travel Insurance Leads Insurers' AI Automation Readiness - Wisevoter</h2>
+      <p>Travel Insurance Leads Insurers' AI Automation Readiness Wisevoter</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Travel Insurance Leads Insurers' AI Automation Readiness Wisevoter</div>
+      <div class="links">
+        <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPZzRRc2tjQ08zSDBQeDV1UmpBX0xnT0o4RFRrLUlZQURJMWVRdmw2VE56SjE4RnRXdW5PSUE5b2Z1bFk3QURrcUhhZzJ6SlBGQUQ5eElUQ3h5ZkJSRDZMeGoxUDA5RUFMNm93WElaY0laUko0Q2Z5aUFCbHdwMGJpSjhBRGV5UVg4c0FzSkt3?oc=5" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Travel%20Insurance%20Leads%20Insurers%27%20AI%20Automation%20Readiness%20-%20Wisevoter%22%0AWisevoter%20%7C%20https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMijgFBVV95cUxPZzRRc2tjQ08zSDBQeDV1UmpBX0xnT0o4RFRrLUlZQURJMWVRdmw2VE56SjE4RnRXdW5PSUE5b2Z1bFk3QURrcUhhZzJ6SlBGQUQ5eElUQ3h5ZkJSRDZMeGoxUDA5RUFMNm93WElaY0laUko0Q2Z5aUFCbHdwMGJpSjhBRGV5UVg4c0FzSkt3%3Foc%3D5%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-4">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Progressive Grocer</span>
+      </div>
+      <h2>Loblaw Adds Ability to Shop Via Meta's Muse AI Agent - Progressive Grocer</h2>
+      <p>Loblaw Adds Ability to Shop Via Meta's Muse AI Agent Progressive Grocer</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Loblaw Adds Ability to Shop Via Meta's Muse AI Agent Progressive Grocer</div>
+      <div class="links">
+        <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE0zVTBSXzJQUXU4b2paaXZGa3ExUlNfVEZzV2xEVlJ6cWJSVFA0aWxodExzMzJTNGFZVHN1Vkd1OUo2VnhpWmVhQlNYOHdleVNUUkhtRjI3UG1EeGNWNXhRSHpNNko0RzFFNUNXSGJZMWlnLW1Sb081R0xLSjR2SzA?oc=5" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Loblaw%20Adds%20Ability%20to%20Shop%20Via%20Meta%27s%20Muse%20AI%20Agent%20-%20Progressive%20Grocer%22%0AProgressive%20Grocer%20%7C%20https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMif0FVX3lxTE0zVTBSXzJQUXU4b2paaXZGa3ExUlNfVEZzV2xEVlJ6cWJSVFA0aWxodExzMzJTNGFZVHN1Vkd1OUo2VnhpWmVhQlNYOHdleVNUUkhtRjI3UG1EeGNWNXhRSHpNNko0RzFFNUNXSGJZMWlnLW1Sb081R0xLSjR2SzA%3Foc%3D5%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-5">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">The Tribune</span>
+      </div>
+      <h2>AI-driven cyber risks reshape underwriting practices in India’s cyber insurance market: Deloitte India - The T</h2>
+      <p>AI-driven cyber risks reshape underwriting practices in India’s cyber insurance market: Deloitte India The Tribune</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>AI-driven cyber risks reshape underwriting practices in India’s cyber insurance market: Deloitte India The Tribune</div>
+      <div class="links">
+        <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUXJEX1djMEtYLXZEOFVmWEw0bGVoeXVxb2lmVUdTTzB2UnRHSTF2dG5lMGdTVnlLTjA3U0lST1ZFQTlFbml3RFNDX0JBblNkcTVSbHdsMFdDbkRQSXA4b1RZczJreno0Y090OEpSZ2RXYUJYX0hQX1dJZEhRV01KSXpRV0Q4WnR0WjVfOEIzRURBb2xMSHEydVI5QUVBTldHaUV2bGpMUHFBRlA1T3d4T1Bjc25TOHFQM0ZfRFVTM3E0b3U1YTJDV2RYT1lsRUpNa185bGlOV0ZteG11cGdndNIB4AFBVV95cUxQUXJEX1djMEtYLXZEOFVmWEw0bGVoeXVxb2lmVUdTTzB2UnRHSTF2dG5lMGdTVnlLTjA3U0lST1ZFQTlFbml3RFNDX0JBblNkcTVSbHdsMFdDbkRQSXA4b1RZczJreno0Y090OEpSZ2RXYUJYX0hQX1dJZEhRV01KSXpRV0Q4WnR0WjVfOEIzRURBb2xMSHEydVI5QUVBTldHaUV2bGpMUHFBRlA1T3d4T1Bjc25TOHFQM0ZfRFVTM3E0b3U1YTJDV2RYT1lsRUpNa185bGlOV0ZteG11cGdndA?oc=5" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22AI-driven%20cyber%20risks%20reshape%20underwriting%20practices%20in%20India%E2%80%99s%20cyber%20insurance%20market%3A%20Deloitte%20India%20-%20The%20T%22%0AThe%20Tribune%20%7C%20https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMi4AFBVV95cUxQUXJEX1djMEtYLXZEOFVmWEw0bGVoeXVxb2lmVUdTTzB2UnRHSTF2dG5lMGdTVnlLTjA3U0lST1ZFQTlFbml3RFNDX0JBblNkcTVSbHdsMFdDbkRQSXA4b1RZczJreno0Y090OEpSZ2RXYUJYX0hQX1dJZEhRV01KSXpRV0Q4WnR0WjVfOEIzRURBb2xMSHEydVI5QUVBTldHaUV2bGpMUHFBRlA1T3d4T1Bjc25TOHFQM0ZfRFVTM3E0b3U1YTJDV2RYT1lsRUpNa185bGlOV0ZteG11cGdndNIB4AFBVV95cUxQUXJEX1djMEtYLXZEOFVmWEw0bGVoeXVxb2lmVUdTTzB2UnRHSTF2dG5lMGdTVnlLTjA3U0lST1ZFQTlFbml3RFNDX0JBblNkcTVSbHdsMFdDbkRQSXA4b1RZczJreno0Y090OEpSZ2RXYUJYX0hQX1dJZEhRV01KSXpRV0Q4WnR0WjVfOEIzRURBb2xMSHEydVI5QUVBTldHaUV2bGpMUHFBRlA1T3d4T1Bjc25TOHFQM0ZfRFVTM3E0b3U1YTJDV2RYT1lsRUpNa185bGlOV0ZteG11cGdndA%3Foc%3D5%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-6">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Insurance Business</span>
+      </div>
+      <h2>AI must not turn wholesale brokers into order takers, warns Sompo's Jon Monks - Insurance Business</h2>
+      <p>AI must not turn wholesale brokers into order takers, warns Sompo's Jon Monks Insurance Business</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>AI must not turn wholesale brokers into order takers, warns Sompo's Jon Monks Insurance Business</div>
+      <div class="links">
+        <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxObGhCRDFoMjZPYkQ2bUJPMFBvV3phWWlDRlhoSHJvWlZwdlk2S2Y3VzNkcGtoX2Zud3d1RW8zYWFiZ3A0UVFNMDhDR0hhUnU2OFk0cjAtUk5uT3kydTFSQXNWRElPTWY2M1FvR2FwN2RWcmQyYTZaTjBRSFBGSGkxaGlNZW00LUpVemR6ZGRLakhidmYycGdkUGh6NXRJNU5fQ2pQMGtsTjdua2FMeEhPXzVSNlRRd3NGYlBBX2p1ZFpFak0zNXo1QXdqM2JLZV83Qm9Xb1BUenQxam8?oc=5" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22AI%20must%20not%20turn%20wholesale%20brokers%20into%20order%20takers%2C%20warns%20Sompo%27s%20Jon%20Monks%20-%20Insurance%20Business%22%0AInsurance%20Business%20%7C%20https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMi2wFBVV95cUxObGhCRDFoMjZPYkQ2bUJPMFBvV3phWWlDRlhoSHJvWlZwdlk2S2Y3VzNkcGtoX2Zud3d1RW8zYWFiZ3A0UVFNMDhDR0hhUnU2OFk0cjAtUk5uT3kydTFSQXNWRElPTWY2M1FvR2FwN2RWcmQyYTZaTjBRSFBGSGkxaGlNZW00LUpVemR6ZGRLakhidmYycGdkUGh6NXRJNU5fQ2pQMGtsTjdua2FMeEhPXzVSNlRRd3NGYlBBX2p1ZFpFak0zNXo1QXdqM2JLZV83Qm9Xb1BUenQxam8%3Foc%3D5%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+
+
+    <section class="block rad"><b>On the radar</b>
+      <div class="line">Allianz's Record Profit Run Comes With a Rising AI Claims Bill - ad-hoc-news.de <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPNXVWN3gycWEzamJBa3RBWFNVOEZuWmhsT0NyQTNBdno3TlFMaDlFTlRfaUtlTXZpeVZYSk9JZ2VzMGJaV1pjUDFXeS16amtXQUdTcndvQUN1dkZteG5wZGJDMGdjM1lwVUhSTTdqbXNBU3ZPb2xWOGwwSzZEelNJRTZjR1FJUlNYNGpYQ2xQN2ZJYlhWajNYQlNsZ21rSGRxUXo1T1lYYU5IM20tR1BudXgwNDV4Snp6ck44MS1fLUI5c2Z3T1pEd3g0cjdpcWM?oc=5" rel="noopener">[ad-hoc-news.de]</a></div>
+      <div class="line">Prime Video introduces AI-powered Progressive Actions for Champions League - Indian Television Dot Com <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPVlhrVVhyNmxuTFJ1MDhmYW54RzBwR0tONzA0bDV3dk1hR0k1YnVtd2R5c3BCOUc2MllmdEl2cnZ1NjhlcklzNFFtMmhDMDRXM3hDUHZQdVhaQ25meHFmT2NCWmlGbHE1NnFRMUhWSS00dTgwVlhpVUtsbVdabzV5VnRqWGhuZGZPaEJUQUR5TWY4NXBfTmdaU284OENlZmVIYllUem1CcGdUeVBsdF9kNw?oc=5" rel="noopener">[Indian Television Dot Com]</a></div>
+      <div class="line">AI Insurance Underwriting Market Is Booming Worldwide | Major - openPR.com <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1VMbW1xOFFBWHhTTXFvd3pCMUQ4UW5qNjcyVlI2OG9YR2VQT0hJemRJQW1UZW1GZUVJQzlJVXRKejloT0haUkxWUEsyRDB0dnlYMUx2Zkx6NmFlS19YczRhRTB1TExNNFlXWFc3Ym54U1pBRHVJZ1pVQjBZZEtEZzR5blVhOHFNanVPRDgzbEJ1enRBYXp0N1h5QQ?oc=5" rel="noopener">[openPR.com]</a></div>
+      <div class="line">Zurich warns systemic AI exceeds private capacity, calls for state backstops - Intelligent Insurer <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2RUMFVNdk5GaXE3RFRmbEtGRXdnYlREbHVmeXZoU0x6WGp5SERKSG1XUzItQTljZ21oU2Q2aG1SekZzOW42blBHVE45dUlUTFlRaXZKdUxGLTNnN0p6bGd3U25qWC1NYWU1eXdvU25GMlBhMDE2N0ZDSjkyLUtPTllOWXprRGg4Tzc2TWRwNWJqeWsxN2VaRUhUTzR6cGpVZEhBcklDbUU1NjFLQmpj?oc=5" rel="noopener">[Intelligent Insurer]</a></div>
+      <div class="line">mea Platform launches AI underwriting solution to accelerate submission decisions - Reinsurance News <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3F5czVaWExaaHlQM2ZDelM1VGd2ZGJuUzdMajl3bnhJT1hfRDd1bnFxbjlpY19SYzF1N0REY0NVMW9qVFZ0OWJXYnN4QUhKSUFpZi05UWoyTms0VXFBdzQtOHFyLXkyR1NJczhoT3VIVGY3elpEejA4cXdHZWVtQ1RPUkgyQm5EYkMzZmNsX3hXYXRsdXlpdVZwM1hhUzl0dVoyXzVIY3cwVDNkX0RReg?oc=5" rel="noopener">[Reinsurance News]</a></div>
+      <div class="line">AI and Automated Phishing Attacks Surge Over 1,200%, Deloitte Urges Insurers to Rethink Risk Assessment - The 420.in <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlh6Ykp6QVFUOV94TnI4MW85cU53aW5GeU5jc1VoX0Fvd1ZzYk56SjN1OGwyb2ktMXgtTXBZMEVVU3BzajJlaU9za2N5aXdrVzZYaVVlMkFfMlRxYXBaVFVGWFE1VWRzRFE2YjNKLTVINkV4SWRIWTRldDFoQ05Ka2FFeTBSdGhyYzhWZmJMQ2JxSlBpUjVSZHozQUtMaDhrUGQ0cmkzNkg1bjBTWFFJSy1ZZ2tnWVV2QVZN?oc=5" rel="noopener">[The 420.in]</a></div>
+      <div class="line">The AI resilience challenge - Zurich Insurance Group <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5WbXpYcTR6c2c0NFBCcHZKQ21fYXZYdEVDdlRBUE1pUnFjb3dhYjZYZ21yYXVRTUVPY2ZBaGNYS3k1MVJPaXllR09Hc1JIWmhUTnZNd1VZS3E0MTNHVGJPMUlZV2ZSSkU0dkdmRHZ4anZFZW5ibUNZ?oc=5" rel="noopener">[Zurich Insurance Group]</a></div>
+      <div class="line">Lawsuits and claims flow from AI glitches - Insurance News <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPYklCYzZnLWlDUUxiQnQ1b20zVDZMNlppXzR5cDhybGx0X0J1NVFyU19CMUhnSEVfTDJOdVpwOWFLbEtscTVQc0JjNXp3RWI1N0lEaW93RHdOZWo2REdWUkItcmpTQ0Z5SzRGYTJfTU96UHZISlkydEdNMGt0Vy1YbkFnVjFjWHUwRUFsU2xQel8?oc=5" rel="noopener">[Insurance News]</a></div>
+      <div class="line">EIOPA flags insurance capital, AI and private credit risks as Solvency II changes near - Traders Union <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPV3hUTS1aVlZ3X2JESFpaUUxzS2g1REZkVnhvUmxPazl3VlB6d2pKaUs0WXpZaGtpd3E4RURTNFNhZU5JZkdHYWt1U1pGUS1pcFAzTEFUTG5Sdm9CLUtZOGVEQks5NUdjR29BNkpETFBZSXo3OEdRangzaTBMN3JHVVdWXzRMUjVNMEF1ZWRONkN2RGJVcDlobw?oc=5" rel="noopener">[Traders Union]</a></div>
+      <div class="line">Travel insurance is most ready for end-to-end AI automation - Life Insurance International <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0JyRTgzQjZ0Rk14QXFfbGN5VkVWaGxGX1Etc2MyWDJKY2lMRW03emRWaDVQNWNzSFplQ2U3VVF2dXJRc0ktMXU1OUxOM2NUbFRkVWh0ajdtVWFwdWg3aUFiWld3bmJSbkpsZzNiRU9mbWhKTG5kYXVqc1pYSWtCQnV5SFFOeVZGRWdrcFpkV1RGUVBCdHNMYTZKMFEydU9jejkw?oc=5" rel="noopener">[Life Insurance International]</a></div>
+    </section>
+  </div>
+
+
+  <div class="pad"><footer>
+    <a href="./index.html">All editions</a><br>
+    Assembled from public RSS and news feeds, ranked by keyword scoring, written by Claude.
+    Every link points to the original publisher. Verify before you quote any figure in a deck.
+  </footer></div>
+</div>
+</body>
+</html>
