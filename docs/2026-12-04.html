@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday, 04 December 2026 · AI &amp; P&amp;C Insurance Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0E1A26; --muted:#5B6B77; --rule:#DDE2E0; --wash:#F1F3F2;
+    --marine:#1B4A6B; --ochre:#9A6B12; --oxblood:#6E2436;
+    --display:"Newsreader",Georgia,serif;
+    --body:"Inter",-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--wash);color:var(--ink);font-family:var(--body);
+       font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .sheet{max-width:760px;margin:0 auto;background:#fff;border-left:1px solid var(--rule);
+         border-right:1px solid var(--rule);min-height:100vh}
+  .pad{padding:0 40px}
+  @media(max-width:640px){.pad{padding:0 20px}body{font-size:16px}}
+  header{padding:40px 0 18px;border-bottom:3px double var(--ink);margin-bottom:0}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:1.6px;
+           text-transform:uppercase;color:var(--marine)}
+  h1{font-family:var(--display);font-weight:400;font-size:clamp(30px,6vw,44px);
+     line-height:1.08;margin:10px 0 8px;letter-spacing:-0.01em}
+  .meta{font-family:var(--mono);font-size:11px;color:var(--muted)}
+  .verdict{font-family:var(--display);font-size:clamp(20px,3.4vw,25px);line-height:1.45;
+           padding:28px 0;border-bottom:1px solid var(--rule)}
+  .verdict .label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:1.4px;
+                  text-transform:uppercase;color:var(--ochre);margin-bottom:10px}
+
+  /* the ladder: every mover indexed by segment and severity before you read on */
+  .ladder{padding:22px 0;border-bottom:1px solid var(--rule)}
+  .ladder a{display:flex;gap:14px;align-items:baseline;text-decoration:none;color:inherit;
+            padding:7px 0;border-bottom:1px dotted var(--rule)}
+  .ladder a:last-child{border-bottom:none}
+  .ladder a:hover .lt{border-bottom:1px solid var(--ochre)}
+  .lseg{font-family:var(--mono);font-size:10px;letter-spacing:1px;text-transform:uppercase;
+        color:var(--marine);width:104px;flex:none}
+  .lt{font-size:15px}
+  .meter{display:inline-flex;gap:3px;flex:none;transform:translateY(-1px)}
+  .meter i{width:8px;height:8px;background:#E3E6E4;display:block}
+  .meter i.on{background:var(--ochre)}
+
+  article{padding:34px 0;border-bottom:1px solid var(--rule)}
+  article h2{font-family:var(--display);font-weight:600;font-size:clamp(23px,4vw,30px);
+             line-height:1.2;margin:10px 0 14px;letter-spacing:-0.01em}
+  .tag{display:flex;gap:12px;align-items:center;font-family:var(--mono);font-size:10px;
+       letter-spacing:1.2px;text-transform:uppercase;color:var(--marine)}
+  .tag .src{color:var(--muted);letter-spacing:0.4px;text-transform:none}
+  .sowhat{border-left:3px solid var(--marine);padding:4px 0 4px 16px;margin:18px 0;
+          color:var(--marine)}
+  .sowhat b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:1.2px;
+            text-transform:uppercase;margin-bottom:3px}
+  .deeper{background:#FBFCFB;border:1px solid var(--rule);padding:20px;margin:18px 0}
+  .deeper b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:1.2px;
+            text-transform:uppercase;color:var(--ochre);margin-bottom:8px}
+  .next{font-family:var(--mono);font-size:12px;color:var(--muted);line-height:1.6}
+  .links{margin-top:16px;font-family:var(--mono);font-size:12px}
+  .links a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ochre);
+           margin-right:18px}
+  .links a:hover{background:#FBF4E6}
+  section.block{padding:30px 0;border-bottom:1px solid var(--rule)}
+  section.block > b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:1.4px;
+                    text-transform:uppercase;margin-bottom:14px}
+  .reg > b{color:var(--oxblood)} .rad > b{color:var(--muted)}
+  .line{font-size:15px;padding:6px 0}
+  .line a{font-family:var(--mono);font-size:10px;color:var(--muted);text-decoration:none}
+  .line a:hover{color:var(--ink)}
+  .close{background:var(--ink);color:#fff;padding:34px 40px;margin-top:0}
+  .close b{font-family:var(--mono);font-size:11px;letter-spacing:1.4px;text-transform:uppercase;
+           color:#8FA9BC;display:block;margin-bottom:10px}
+  .close p{font-family:var(--display);font-size:22px;line-height:1.4;margin:0}
+  footer{padding:26px 0 50px;font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.8}
+  footer a{color:var(--marine)}
+  a:focus-visible{outline:2px solid var(--ochre);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="pad">
+    <header>
+      <div class="eyebrow">AI &amp; P&amp;C Insurance · Daily Brief</div>
+      <h1>Friday, 04 December 2026</h1>
+      <div class="meta">34 sources scanned · 19 qualified · 6 movers · generated 14:40 EST</div>
+    </header>
+
+    <div class="verdict"><span class="label">The verdict</span>Automated analysis was unavailable for this run, so this is the ranked source list without commentary.</div>
+
+    <nav class="ladder" aria-label="Today's movers">
+      <a href="#item-1">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Vertafore Advances its Digital Underwriter Vision with Latest Velocity AI Agent to Accelerate MGA Speed to Mar</span>
+      </a>
+      <a href="#item-2">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Connecticut proposes ongoing testing of AI in underwriting and claims - Insurance Business</span>
+      </a>
+      <a href="#item-3">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">LUMIQ Launches ClaimsCone 360 to Bring Agentic AI to Insurance Claims Lifecycle - Lokmat Times</span>
+      </a>
+      <a href="#item-4">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Insurtech Vertafore expands AI underwriting capabilities for MGAs - Beinsure</span>
+      </a>
+      <a href="#item-5">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Law firm gets Lloyd's-backed cover for AI agents that work independently</span>
+      </a>
+      <a href="#item-6">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">What Do AI Damage Estimates Bring to the Claims Table?</span>
+      </a>
+    </nav>
+
+    <article id="item-1">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Coverager</span>
+      </div>
+      <h2>Vertafore Advances its Digital Underwriter Vision with Latest Velocity AI Agent to Accelerate MGA Speed to Mar</h2>
+      <p>Velocity Configuration Agent helps MGAs adapt faster to changing business and carrier requirements while creating more capacity for specialized expertise The post Vertafore Advances its Digital Underwriter Vision with La</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Velocity Configuration Agent helps MGAs adapt faster to changing business and carrier requirements while creating more capacity for specialized expertise The post Vertafore Advances its Digital Underwriter Vision with Latest Velocity AI Agent to Accelerate MGA Speed to Market and Expand Team Capacity appeared first on Coverager - Insurance news and insights .</div>
+      <div class="links">
+        <a href="https://coverager.com/vertafore-advances-its-digital-underwriter-vision-with-latest-velocity-ai-agent-to-accelerate-mga-speed-to-market-and-expand-team-capacity" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Vertafore%20Advances%20its%20Digital%20Underwriter%20Vision%20with%20Latest%20Velocity%20AI%20Agent%20to%20Accelerate%20MGA%20Speed%20to%20Mar%22%0ACoverager%20%7C%20https%3A%2F%2Fcoverager.com%2Fvertafore-advances-its-digital-underwriter-vision-with-latest-velocity-ai-agent-to-accelerate-mga-speed-to-market-and-expand-team-capacity%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-2">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Insurance Business</span>
+      </div>
+      <h2>Connecticut proposes ongoing testing of AI in underwriting and claims - Insurance Business</h2>
+      <p>Connecticut proposes ongoing testing of AI in underwriting and claims Insurance Business</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Connecticut proposes ongoing testing of AI in underwriting and claims Insurance Business</div>
+      <div class="links">
+        <a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM2VxS2ludFktblpRMFJaT2cxRjdUajBtdUpTMkFxS0NkdDR2akRwZzJtUldmaDR6LXhncVU3RFY0X202R2VGeGtGR0R4WkxOd1hhaVZveS1TX1luTUNPZmc4ZThLd2kxNjVrOXJpQnFHem5FeHAzNHJkTFpBTFBWNm9GT0k4VUhhVF9pZnlQRDZ1bG9lZmNJNVB6ZUduXzZzbXNURlVhX0dGS1lGTUI0SjM5dTBvWlhfN2UtZW5OLUVqRnJRaEZ2Rm9YU1FEQjJtY2Zv?oc=5" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Connecticut%20proposes%20ongoing%20testing%20of%20AI%20in%20underwriting%20and%20claims%20-%20Insurance%20Business%22%0AInsurance%20Business%20%7C%20https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMi0wFBVV95cUxOM2VxS2ludFktblpRMFJaT2cxRjdUajBtdUpTMkFxS0NkdDR2akRwZzJtUldmaDR6LXhncVU3RFY0X202R2VGeGtGR0R4WkxOd1hhaVZveS1TX1luTUNPZmc4ZThLd2kxNjVrOXJpQnFHem5FeHAzNHJkTFpBTFBWNm9GT0k4VUhhVF9pZnlQRDZ1bG9lZmNJNVB6ZUduXzZzbXNURlVhX0dGS1lGTUI0SjM5dTBvWlhfN2UtZW5OLUVqRnJRaEZ2Rm9YU1FEQjJtY2Zv%3Foc%3D5%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-3">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Lokmat Times</span>
+      </div>
+      <h2>LUMIQ Launches ClaimsCone 360 to Bring Agentic AI to Insurance Claims Lifecycle - Lokmat Times</h2>
+      <p>LUMIQ Launches ClaimsCone 360 to Bring Agentic AI to Insurance Claims Lifecycle Lokmat Times</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>LUMIQ Launches ClaimsCone 360 to Bring Agentic AI to Insurance Claims Lifecycle Lokmat Times</div>
+      <div class="links">
+        <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOMGx1UVBybjNfZzJhRDRmMkNyTjNURGUxell3dU5WWF9aVFNkNFc0UFR6dU1MTXpUSnFFM1ZselNiWUJKblBpb2RIc1ZzUm95TjAyU2dvV0lGX1lKemtQcXBkSXlna2k2a2ZFX1BZcGo0NEZYNWlWWjhJQkR6MnhNY3hUTkJmN281aWliLTFZRS1NOFVZY3E5OW5vZVdxY2lfLTRXSnNrMUVubndNZFdzMkpHalJyN00wVWFFeXJuVENndEdD0gHKAUFVX3lxTE9wZUFtRFN0RU1oYnVaSURsS3IxUkY1VGNNWjZNM3EtWmtwRTJxQjdvS3dHaUttV1RMcWJiUE5NT1R4VFlvRDY5eFZCVjVQbl85U3ZDcU9UMnhTY2dRUWM4d1llcXJIWnJYb2d5QzFxd01BWk1SRjhNRmRGOWxvN3JyVXNPSENtZkxzaGRTbFQxeW1LRWtkenBaSTlJU09EcXk1cVFqYUsxV3d3WlFJWm9nNGxrVHRHdzRfNkpfQURkTC15MHZjdHRZLXc?oc=5" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22LUMIQ%20Launches%20ClaimsCone%20360%20to%20Bring%20Agentic%20AI%20to%20Insurance%20Claims%20Lifecycle%20-%20Lokmat%20Times%22%0ALokmat%20Times%20%7C%20https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMixAFBVV95cUxOMGx1UVBybjNfZzJhRDRmMkNyTjNURGUxell3dU5WWF9aVFNkNFc0UFR6dU1MTXpUSnFFM1ZselNiWUJKblBpb2RIc1ZzUm95TjAyU2dvV0lGX1lKemtQcXBkSXlna2k2a2ZFX1BZcGo0NEZYNWlWWjhJQkR6MnhNY3hUTkJmN281aWliLTFZRS1NOFVZY3E5OW5vZVdxY2lfLTRXSnNrMUVubndNZFdzMkpHalJyN00wVWFFeXJuVENndEdD0gHKAUFVX3lxTE9wZUFtRFN0RU1oYnVaSURsS3IxUkY1VGNNWjZNM3EtWmtwRTJxQjdvS3dHaUttV1RMcWJiUE5NT1R4VFlvRDY5eFZCVjVQbl85U3ZDcU9UMnhTY2dRUWM4d1llcXJIWnJYb2d5QzFxd01BWk1SRjhNRmRGOWxvN3JyVXNPSENtZkxzaGRTbFQxeW1LRWtkenBaSTlJU09EcXk1cVFqYUsxV3d3WlFJWm9nNGxrVHRHdzRfNkpfQURkTC15MHZjdHRZLXc%3Foc%3D5%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-4">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Beinsure</span>
+      </div>
+      <h2>Insurtech Vertafore expands AI underwriting capabilities for MGAs - Beinsure</h2>
+      <p>Insurtech Vertafore expands AI underwriting capabilities for MGAs Beinsure</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Insurtech Vertafore expands AI underwriting capabilities for MGAs Beinsure</div>
+      <div class="links">
+        <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXljN3BieXQ1SnZfOV82cERtWWNCazlzeUpfa2d3TlE0d29ocHlNV0xfLWtUYzlia0Z5blNuRlEwblRCVVQ5dlBDX2ZrTTI5WkR5WjM0SEszb3pWbVFVVXpZSlRDQzEwQ3RfUGtCV3o1TjFIQUJTaGJPM2ZLVU9SV0M0TlF4Ym4xRlE?oc=5" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Insurtech%20Vertafore%20expands%20AI%20underwriting%20capabilities%20for%20MGAs%20-%20Beinsure%22%0ABeinsure%20%7C%20https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMiigFBVV95cUxPLXljN3BieXQ1SnZfOV82cERtWWNCazlzeUpfa2d3TlE0d29ocHlNV0xfLWtUYzlia0Z5blNuRlEwblRCVVQ5dlBDX2ZrTTI5WkR5WjM0SEszb3pWbVFVVXpZSlRDQzEwQ3RfUGtCV3o1TjFIQUJTaGJPM2ZLVU9SV0M0TlF4Ym4xRlE%3Foc%3D5%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-5">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Insurance Business Canada</span>
+      </div>
+      <h2>Law firm gets Lloyd's-backed cover for AI agents that work independently</h2>
+      <p>A New York law firm now insures work that its software does without a lawyer checking it. The model has precedents in other markets, and some clear limits</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>A New York law firm now insures work that its software does without a lawyer checking it. The model has precedents in other markets, and some clear limits</div>
+      <div class="links">
+        <a href="https://www.insurancebusinessmag.com/ca/news/breaking-news/law-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599949.aspx" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Law%20firm%20gets%20Lloyd%27s-backed%20cover%20for%20AI%20agents%20that%20work%20independently%22%0AInsurance%20Business%20Canada%20%7C%20https%3A%2F%2Fwww.insurancebusinessmag.com%2Fca%2Fnews%2Fbreaking-news%2Flaw-firm-gets-lloydsbacked-cover-for-ai-agents-that-work-independently-599949.aspx%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-6">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Insurance Journal (National)</span>
+      </div>
+      <h2>What Do AI Damage Estimates Bring to the Claims Table?</h2>
+      <p>Bringing two sides on anything together seems less than likely in an increasingly polarized world. But some believe that artificial intelligence has a chance to bring two opposites closer to an unlikely agreement. AI-gen</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Bringing two sides on anything together seems less than likely in an increasingly polarized world. But some believe that artificial intelligence has a chance to bring two opposites closer to an unlikely agreement. AI-generated damage estimates could, through cold, hard …</div>
+      <div class="links">
+        <a href="https://www.insurancejournal.com/news/national/2026/12/04/894566.htm" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22What%20Do%20AI%20Damage%20Estimates%20Bring%20to%20the%20Claims%20Table%3F%22%0AInsurance%20Journal%20%28National%29%20%7C%20https%3A%2F%2Fwww.insurancejournal.com%2Fnews%2Fnational%2F2026%2F12%2F04%2F894566.htm%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+
+
+    <section class="block rad"><b>On the radar</b>
+      <div class="line">Cyberbullying has outgrown harassment, and AI is making it harder to spot, Zurich exec says <a href="https://www.insurancebusinessmag.com/ca/news/cyber/cyberbullying-has-outgrown-harassment-and-ai-is-making-it-harder-to-spot-zurich-exec-says-599827.aspx" rel="noopener">[Insurance Business Canada]</a></div>
+      <div class="line">Markel and Bain’s AI launch a ‘$10bn growth opportunity’ - Insurance Post <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzMzTFQxV3V1ZmloamZOWVJMUW1YUHFmeUFPaXZFTVdvdks1eVc2MTQtM3JLUkNZRF9JUzgxcGFVRkMwcEIzcHlXTC16bWM4X0F2elY4WUxidHM0SlAycVBEUDRGVzhCdXRDOEJYRWdSYjktX3lrV2owbWc1MDRoZmRiTGZhbFhGRE04MjB1SVItUGNydnVHaUV3?oc=5" rel="noopener">[Insurance Post]</a></div>
+      <div class="line">InsureThink Why establish FNOL standards before implementing an AI agent - Digital Insurance <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPNFlOSmZ6VWUtbGZNU1JKeFRJQ2pONzdBWE45ak1MTERoOXpnVTJLQXFDZzQwaFJDYjF0SUhhUTFFSmZMckY0SExWMFhsQWQwenZMLWs0Y2hIbHdsMllnTDhTdURnaU9VV2xhNnNKamhTWGo0WnVzelplMEluUS12Njg1M19QRjFiUW1pTkR0a0hDem1IaHc?oc=5" rel="noopener">[Digital Insurance]</a></div>
+      <div class="line">InsureThink The legacy bottlenecks that can erase underwriting AI gains - Digital Insurance <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPRGRvWFhVaXAyV0d6QXFkU1g3M2JocHc5akV2RjczMkJRb1NJXzEzNWdLbEhKcjN3YkV2cFc2cWFFRkFYQXhIbTUzYzc0WmlLS1lQRHlKR2RqM296TXduQWZsMldPV01meHVYdXRuNmUySFotaXF0RnMxejJudmJyaEw1djBlMXNXLVE?oc=5" rel="noopener">[Digital Insurance]</a></div>
+      <div class="line">SCOR sees no threat from AI-fuelled alternative capital. Plans to retain more profitable risk: CEO <a href="https://www.artemis.bm/news/scor-sees-no-threat-from-ai-fuelled-alternative-capital-plans-to-retain-more-profitable-risk-ceo" rel="noopener">[Artemis]</a></div>
+      <div class="line">ScienceSoft Releases Q3 2026 Insurance AI Trend Watch Report - GlobeNewswire <a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxPWV9BTU9UZ1pRZzdJbkVLMl9MaWFmQUdsYm42Q3hES2JXZXhQN29rbXZSUl8xYmxzVGQ5a2lxRC1vd0Ftc016Nmx0cUZyN3ozd1BhTElnUHkzMkwzX3VHTlBNT3hzZFl3Z3N2UDJaQzVmcUZkSFhZakdDNThYVTlWVm15SDNDd2RPeVFlaHNJN1paejJaSThhVFN6RkkwelJQS3B3ZjM3Z1d5LWZVRnpYV2hKOXo0NkJwZ0VZYXMtYmg1eC1WdHRWaUQ4TlE?oc=5" rel="noopener">[GlobeNewswire]</a></div>
+      <div class="line">Can AI Improve Selective Insurance's Claims Management Efficiency? - TradingView <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVVmT1c3eWxVODJkYjcyaW1RaUI0d1pFcDNGYkxsWWctRU9RcTZETW8zdGgzTlp3Ykt3SU9PaVlDb2Q5SC1lSmh5MmJWX2U3aVdiY0t6VGQwbjM1WUNZVG1qYlEtSTFYU1JCTnJFeEpsUWwxMFNzenJrRDRnX0pnRzNLQ2k4Tm5tUWVpelZKZkpUd2xMdTh4RjdGN3lISW9hU19IRU1iQWYyVzViUncwVXhUTFJ5LUlkUW4tQnpR?oc=5" rel="noopener">[TradingView]</a></div>
+      <div class="line">Why wholesalers' real AI advantage is the data they already have - Insurance Business <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNc1g3QThzT002WlRvY3BYeHNSenN2WEgwd2dPLXRhemRPajNxOVJlVEQtOEVOMWpxR0QwOUZOZ2xmOElObzRFZG44MU9mU0lHLXd5b2J1R0FxZ1dHRi1hQjFjVENnRV9LNGc0TjVwdEJHaWFZemhlVFVNRXNybmlHbFUzZTd4NVVQYVdielR1N2MxWExaU3JmYVk1RE5FVGxHRFlLenFIVDBkUWhveWlzYXBWV0xqT0kyMVg2RnBzS0NTZWdaM3ktdkNQSQ?oc=5" rel="noopener">[Insurance Business]</a></div>
+      <div class="line">AI cover will be born in E&S - there isn't enough case law yet for mainstream carriers - Insurance Business <a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTmFfdE4xQWlEOGdweFZuOGNrWHpsNHNMX2pOQWZKbHExN25qdFZ2SklLQkgwT0xEZVZhNDBJRjlaa1R0bGtnby1fVkdtM2J0SXM0czVmLXduM2VmdnNLejk3NzFaS1k5RUJTZ2tCZUhuNVR0dkkxamZuUmg0SS1SaFdGcnFWS3BaNm5FdHBhMnZfRkdFRnF0VDVsMFdpMENGcXNYVlljaXpld3NfYm9ZLVczcHFWZFpHeUpkR0Q1bzVSZjBiN3RfMEN1bTRiTHV2akN6ejhjUV8xV3VUeG5jOER4aGN5dkZ6bHZkMEtzdw?oc=5" rel="noopener">[Insurance Business]</a></div>
+      <div class="line">AI finds theoretical flaws in the encryption standard that was meant to be quantum-safe - Insurance Business <a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYlcyOHdGOFgySmVXcTE1M1JQS3ZYS1JKbFMxUTJkUFctSmI0NFlGdExJR2xwbmJQaTBPLTlndWxBX0NsQVIydTRkX3RtN1luaE1JNzRhOTFOM1NBbDZyb0tnRVBkSE5GalpvQW5QRTA2MGMwZUVjcmJEcjUwT0xTaWs2SzdxUFFEWW9RN1JqV1UzVUFSdGZITmhNVzgxRngzSDc4bmVDenljU1ZLWUc0ZjYzR0NVR2RIcFdlbFlITUhyQlJNWi1yU29SbW41RjlGMXlocXlXMVFpVmhzSlZTYi1YNA?oc=5" rel="noopener">[Insurance Business]</a></div>
+    </section>
+  </div>
+
+
+  <div class="pad"><footer>
+    <a href="./index.html">All editions</a><br>
+    Assembled from public RSS and news feeds, ranked by keyword scoring, written by Claude.
+    Every link points to the original publisher. Verify before you quote any figure in a deck.
+  </footer></div>
+</div>
+</body>
+</html>
