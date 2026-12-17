@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thursday, 17 December 2026 · AI &amp; P&amp;C Insurance Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0E1A26; --muted:#5B6B77; --rule:#DDE2E0; --wash:#F1F3F2;
+    --marine:#1B4A6B; --ochre:#9A6B12; --oxblood:#6E2436;
+    --display:"Newsreader",Georgia,serif;
+    --body:"Inter",-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--wash);color:var(--ink);font-family:var(--body);
+       font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .sheet{max-width:760px;margin:0 auto;background:#fff;border-left:1px solid var(--rule);
+         border-right:1px solid var(--rule);min-height:100vh}
+  .pad{padding:0 40px}
+  @media(max-width:640px){.pad{padding:0 20px}body{font-size:16px}}
+  header{padding:40px 0 18px;border-bottom:3px double var(--ink);margin-bottom:0}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:1.6px;
+           text-transform:uppercase;color:var(--marine)}
+  h1{font-family:var(--display);font-weight:400;font-size:clamp(30px,6vw,44px);
+     line-height:1.08;margin:10px 0 8px;letter-spacing:-0.01em}
+  .meta{font-family:var(--mono);font-size:11px;color:var(--muted)}
+  .verdict{font-family:var(--display);font-size:clamp(20px,3.4vw,25px);line-height:1.45;
+           padding:28px 0;border-bottom:1px solid var(--rule)}
+  .verdict .label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:1.4px;
+                  text-transform:uppercase;color:var(--ochre);margin-bottom:10px}
+
+  /* the ladder: every mover indexed by segment and severity before you read on */
+  .ladder{padding:22px 0;border-bottom:1px solid var(--rule)}
+  .ladder a{display:flex;gap:14px;align-items:baseline;text-decoration:none;color:inherit;
+            padding:7px 0;border-bottom:1px dotted var(--rule)}
+  .ladder a:last-child{border-bottom:none}
+  .ladder a:hover .lt{border-bottom:1px solid var(--ochre)}
+  .lseg{font-family:var(--mono);font-size:10px;letter-spacing:1px;text-transform:uppercase;
+        color:var(--marine);width:104px;flex:none}
+  .lt{font-size:15px}
+  .meter{display:inline-flex;gap:3px;flex:none;transform:translateY(-1px)}
+  .meter i{width:8px;height:8px;background:#E3E6E4;display:block}
+  .meter i.on{background:var(--ochre)}
+
+  article{padding:34px 0;border-bottom:1px solid var(--rule)}
+  article h2{font-family:var(--display);font-weight:600;font-size:clamp(23px,4vw,30px);
+             line-height:1.2;margin:10px 0 14px;letter-spacing:-0.01em}
+  .tag{display:flex;gap:12px;align-items:center;font-family:var(--mono);font-size:10px;
+       letter-spacing:1.2px;text-transform:uppercase;color:var(--marine)}
+  .tag .src{color:var(--muted);letter-spacing:0.4px;text-transform:none}
+  .sowhat{border-left:3px solid var(--marine);padding:4px 0 4px 16px;margin:18px 0;
+          color:var(--marine)}
+  .sowhat b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:1.2px;
+            text-transform:uppercase;margin-bottom:3px}
+  .deeper{background:#FBFCFB;border:1px solid var(--rule);padding:20px;margin:18px 0}
+  .deeper b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:1.2px;
+            text-transform:uppercase;color:var(--ochre);margin-bottom:8px}
+  .next{font-family:var(--mono);font-size:12px;color:var(--muted);line-height:1.6}
+  .links{margin-top:16px;font-family:var(--mono);font-size:12px}
+  .links a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ochre);
+           margin-right:18px}
+  .links a:hover{background:#FBF4E6}
+  section.block{padding:30px 0;border-bottom:1px solid var(--rule)}
+  section.block > b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:1.4px;
+                    text-transform:uppercase;margin-bottom:14px}
+  .reg > b{color:var(--oxblood)} .rad > b{color:var(--muted)}
+  .line{font-size:15px;padding:6px 0}
+  .line a{font-family:var(--mono);font-size:10px;color:var(--muted);text-decoration:none}
+  .line a:hover{color:var(--ink)}
+  .close{background:var(--ink);color:#fff;padding:34px 40px;margin-top:0}
+  .close b{font-family:var(--mono);font-size:11px;letter-spacing:1.4px;text-transform:uppercase;
+           color:#8FA9BC;display:block;margin-bottom:10px}
+  .close p{font-family:var(--display);font-size:22px;line-height:1.4;margin:0}
+  footer{padding:26px 0 50px;font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.8}
+  footer a{color:var(--marine)}
+  a:focus-visible{outline:2px solid var(--ochre);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="pad">
+    <header>
+      <div class="eyebrow">AI &amp; P&amp;C Insurance · Daily Brief</div>
+      <h1>Thursday, 17 December 2026</h1>
+      <div class="meta">34 sources scanned · 28 qualified · 6 movers · generated 12:10 EST</div>
+    </header>
+
+    <div class="verdict"><span class="label">The verdict</span>Automated analysis was unavailable for this run, so this is the ranked source list without commentary.</div>
+
+    <nav class="ladder" aria-label="Today's movers">
+      <a href="#item-1">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">SuperDial raises $38.5 million</span>
+      </a>
+      <a href="#item-2">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Supercede introduces AI-powered access to reinsurance placement data through Copilot and Claude</span>
+      </a>
+      <a href="#item-3">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Federato appoints Mark Boland as CFO</span>
+      </a>
+      <a href="#item-4">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Q&A with Sean Bourgeois</span>
+      </a>
+      <a href="#item-5">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Data leakage are the main risk of agentic AI in insurance - Yahoo Finance</span>
+      </a>
+      <a href="#item-6">
+        <span class="lseg">Unclassified</span>
+        <span class="meter" aria-label="severity 3 of 5">
+<i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i>        </span>
+        <span class="lt">Insurance AI in 2027: Claims Automation Will Be Judged by How It Handles Exceptions - Unite.AI</span>
+      </a>
+    </nav>
+
+    <article id="item-1">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Coverager</span>
+      </div>
+      <h2>SuperDial raises $38.5 million</h2>
+      <p>The startup is developing direct communication between AI agents representing providers and insurers. The post SuperDial raises $38.5 million appeared first on Coverager - Insurance news and insights .</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>The startup is developing direct communication between AI agents representing providers and insurers. The post SuperDial raises $38.5 million appeared first on Coverager - Insurance news and insights .</div>
+      <div class="links">
+        <a href="https://coverager.com/superdial-raises-38-5-million" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22SuperDial%20raises%20%2438.5%20million%22%0ACoverager%20%7C%20https%3A%2F%2Fcoverager.com%2Fsuperdial-raises-38-5-million%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-2">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Reinsurance News</span>
+      </div>
+      <h2>Supercede introduces AI-powered access to reinsurance placement data through Copilot and Claude</h2>
+      <p>Reinsurance technology company Supercede has introduced a new AI integration designed to give reinsurance buyers direct access to their placement information through widely used AI assistants, including Microsoft Copilot</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Reinsurance technology company Supercede has introduced a new AI integration designed to give reinsurance buyers direct access to their placement information through widely used AI assistants, including Microsoft Copilot and Claude. Called Supercede MCP, the new functionality allows users to review complex reinsurance programmes, examine placement information and make changes to records using natural language […] The post Supercede introduces AI-powered access to reinsurance placement data through Copilot and Claude appeared first on ReinsuranceNe.ws .</div>
+      <div class="links">
+        <a href="https://www.reinsurancene.ws/supercede-introduces-ai-powered-access-to-reinsurance-placement-data-through-copilot-and-claude" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Supercede%20introduces%20AI-powered%20access%20to%20reinsurance%20placement%20data%20through%20Copilot%20and%20Claude%22%0AReinsurance%20News%20%7C%20https%3A%2F%2Fwww.reinsurancene.ws%2Fsupercede-introduces-ai-powered-access-to-reinsurance-placement-data-through-copilot-and-claude%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-3">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Reinsurance News</span>
+      </div>
+      <h2>Federato appoints Mark Boland as CFO</h2>
+      <p>Federato, an AI-powered underwriting platform for the insurance industry, has announced the appointment of Mark Boland as Chief Financial Officer. In his new role, Boland will lead Federato’s finance and operations organ</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Federato, an AI-powered underwriting platform for the insurance industry, has announced the appointment of Mark Boland as Chief Financial Officer. In his new role, Boland will lead Federato’s finance and operations organisation as the company expands its business across carriers, managing general agents (MGAs) and MGA aggregators in North America, EMEA and Asia Pacific, following […] The post Federato appoints Mark Boland as CFO appeared first on ReinsuranceNe.ws .</div>
+      <div class="links">
+        <a href="https://www.reinsurancene.ws/federato-appoints-mark-boland-as-cfo" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Federato%20appoints%20Mark%20Boland%20as%20CFO%22%0AReinsurance%20News%20%7C%20https%3A%2F%2Fwww.reinsurancene.ws%2Ffederato-appoints-mark-boland-as-cfo%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-4">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Coverager</span>
+      </div>
+      <h2>Q&A with Sean Bourgeois</h2>
+      <p>Sean Bourgeois on launching Switch and why insurers need an independent check on AI-generated answers. The post Q&A with Sean Bourgeois appeared first on Coverager - Insurance news and insights .</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Sean Bourgeois on launching Switch and why insurers need an independent check on AI-generated answers. The post Q&A with Sean Bourgeois appeared first on Coverager - Insurance news and insights .</div>
+      <div class="links">
+        <a href="https://coverager.com/qa-with-sean-bourgeois" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Q%26A%20with%20Sean%20Bourgeois%22%0ACoverager%20%7C%20https%3A%2F%2Fcoverager.com%2Fqa-with-sean-bourgeois%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-5">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Yahoo Finance</span>
+      </div>
+      <h2>Data leakage are the main risk of agentic AI in insurance - Yahoo Finance</h2>
+      <p>Data leakage are the main risk of agentic AI in insurance Yahoo Finance</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Data leakage are the main risk of agentic AI in insurance Yahoo Finance</div>
+      <div class="links">
+        <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOMk5sek10ejZUWEw4akpZVzBoWU9KaVJicjQ3X1lUczM1OXgwVGYzd09NXzQ3NGVWMHczbVBXbjJfbkFzb0llMDNSaFNhcnE5VThzTElEYkl4NDlBUUlaZkl3dGZISnlER2FCbmU4T3Exc2lOZnJBSUJxTzg2OXllU1J3?oc=5" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Data%20leakage%20are%20the%20main%20risk%20of%20agentic%20AI%20in%20insurance%20-%20Yahoo%20Finance%22%0AYahoo%20Finance%20%7C%20https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMiggFBVV95cUxOMk5sek10ejZUWEw4akpZVzBoWU9KaVJicjQ3X1lUczM1OXgwVGYzd09NXzQ3NGVWMHczbVBXbjJfbkFzb0llMDNSaFNhcnE5VThzTElEYkl4NDlBUUlaZkl3dGZISnlER2FCbmU4T3Exc2lOZnJBSUJxTzg2OXllU1J3%3Foc%3D5%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+    <article id="item-6">
+      <div class="tag">
+        <span>Unclassified</span>
+        <span class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>
+        <span class="src">Unite.AI</span>
+      </div>
+      <h2>Insurance AI in 2027: Claims Automation Will Be Judged by How It Handles Exceptions - Unite.AI</h2>
+      <p>Insurance AI in 2027: Claims Automation Will Be Judged by How It Handles Exceptions Unite.AI</p>
+      <div class="sowhat"><b>So what</b>Not assessed on this run.</div>
+      <div class="deeper"><b>Deeper</b>Insurance AI in 2027: Claims Automation Will Be Judged by How It Handles Exceptions Unite.AI</div>
+      <div class="links">
+        <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1FNOTNwc1ZnYm5HUTJ5cVJwbzRTRVdxS2RoOFRleDdCczJEMzRmVXFwUDZqeXdORmpOQTU1cGxBSzhJZ2lYVjF0aEgzMWlKV0N0eWN1QzRaa3l3b1ZtYkZTTFJQQnROOFp6UnQ5SDEwd0lFRnhiSktGU2pfZ2VtdVJ5bjhzdEZ6UnNUbHZZb25XempZM1BQUkV3QmQwR2tEc3Z3WTJaUQ?oc=5" rel="noopener">Read the source</a>
+        <a href="https://claude.ai/new?q=This%20came%20up%20in%20my%20daily%20AI%20and%20P%26C%20insurance%20brief%3A%0A%0A%22Insurance%20AI%20in%202027%3A%20Claims%20Automation%20Will%20Be%20Judged%20by%20How%20It%20Handles%20Exceptions%20-%20Unite.AI%22%0AUnite.AI%20%7C%20https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMipwFBVV95cUxOd1FNOTNwc1ZnYm5HUTJ5cVJwbzRTRVdxS2RoOFRleDdCczJEMzRmVXFwUDZqeXdORmpOQTU1cGxBSzhJZ2lYVjF0aEgzMWlKV0N0eWN1QzRaa3l3b1ZtYkZTTFJQQnROOFp6UnQ5SDEwd0lFRnhiSktGU2pfZ2VtdVJ5bjhzdEZ6UnNUbHZZb25XempZM1BQUkV3QmQwR2tEc3Z3WTJaUQ%3Foc%3D5%0A%0AGive%20me%20the%20full%20picture.%20What%20actually%20happened%2C%20what%20it%20changes%20for%20a%20global%20property%20and%20casualty%20carrier%20across%20underwriting%2C%20claims%20and%20distribution%2C%20who%20is%20exposed%2C%20what%20is%20still%20unproven%2C%20and%20the%20two%20questions%20I%20should%20put%20to%20my%20own%20team%20about%20it%20this%20week.%20Search%20for%20the%20latest%20if%20you%20can." rel="noopener">Ask Claude about this</a>
+      </div>
+    </article>
+
+
+    <section class="block rad"><b>On the radar</b>
+      <div class="line">M&As Are a Fast Path to Growth, But a Blocker for Agentic AI - - Insurance Edge <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPb3IyYlpneGtVUzMxTXN1MGNZYU5xM1puM19WY0k0c3lmcVdyeUg0SUZUSHVPeWRCRHJZTzY5RG15MEpEQ1VmMHFjT0R5MGFUZzU2RVJ1YXo3bUxKaDA5cGUwRE8xWjZGRk03cUhIeHFpb1M4VUxiNzB0UFlxZXpBZzE2ZXFDTnBsaG1GWTBaZURWWjdGa0xQRUdKeU9vQQ?oc=5" rel="noopener">[Insurance Edge]</a></div>
+      <div class="line">15 New ‘Demo Days’ for Insurance Technology Discovery in 2027 <a href="https://www.insurancejournal.com/news/national/2026/12/17/896141.htm" rel="noopener">[Insurance Journal (National)]</a></div>
+      <div class="line">Insurers Are Excluding AI From Commercial Insurance Policies - www.inc.com <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQYm5JOE5mcnlQcG1PRUZvaU9yRzZYLVZ2YkpXVkFibDFFVjg2d25TYWhCM0RCcGxpZE9VUTlLb2tSSEVlUXJJVHVlYzRRY1lvNThWNDdkQU1NQmR4Z3ZYcG9lNnFBU01aV3VFanpMTVpKX1lEOFBmX0hjTG50R25WUmhzZTc5RzQwQVlmTllPc0ZXdnJCRTNzT1pNTU0walNRaGdJ?oc=5" rel="noopener">[www.inc.com]</a></div>
+      <div class="line">Supercede launches ‘industry first’ Copilot and Claude placements - Insurance Post <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb0ttaWxiMWdXV1hOZkdWeWJMWVc5Qjh6eXlRQ2tSSXczUWVueEJwbDRqV0tHNnFWZUk0ejNBSGQtclFoXzZsM3E5QWFrZXl1aW9xcGxHM2hJM3Z4UnVudi1NYnA5a2FSakl0bjdHbVItdTJXejl1UEphelhvcjNEaXdVUHVkd3BIYm5LeGV3dk9qdWE5M3l5OFp0YUlQekZ1a0JWd2lTUGc?oc=5" rel="noopener">[Insurance Post]</a></div>
+      <div class="line">Law firms’ AI exposures offer huge premium opportunity - Intelligent Insurer <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNZTB6eGViakpQYUR6ZV9JNV94bkEzOWNrUEIzYkFrZEVMQjJQS1VKUEtLSnhyZTREbHNQdUR2QnJuQnJHMUNSeHFScmtCcjQ1ZEltbHpYWkE0akZaRC02QmtYbWhBUE9DMzNQcHE3bFNVV3JnZHdkS0ZxNFIwdDhucDY0V084NXR4YUR0b2xaUEhVdw?oc=5" rel="noopener">[Intelligent Insurer]</a></div>
+      <div class="line">Generali bets on China as AI enters green insurance - marketscreener.com <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQemkxcXpkbTh1aVFzcjJwWUJ6Yk1jZVVSTXBCRVJSa3REMTFIbXFyQXo4S2NUMW5rT3VwanBLWUFtUG1aY0hGZ0FHT0pSYk9lbWxrQzh5bGhVZGVzNHcxWGZmb1ktSWlPYjdZbUlJSkprX3FydFpZNk8xVDg1RUNqWFR3OW5UWXc4VkxLbFpIWWtycWVnaE1zeDZyWF9nNUtFTE5sVWdLZw?oc=5" rel="noopener">[marketscreener.com]</a></div>
+      <div class="line">Elevated AI risk for law firms poses insurance opportunity - Intelligent Insurer <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOTGxWVnViQmFaVWNXVXZMOTk1UlNWWEQzZGRlcDlQajAwMXBqZzhWYnhPcWtram01bTRjUWNhS3BYc25raW5WYjdxenNzbWhXTHk0YUdGUjMtNzNKLUE0WTBsOUJUVFJTV3hRQXNRY0czNmU2T2VleXAwLTlkdGgtSklEZXRPcUpBaHVGcmtCZE5KbXM0bzUzZQ?oc=5" rel="noopener">[Intelligent Insurer]</a></div>
+      <div class="line">Google to Pay $1B in FTC Settlement, Let Schools Opt Out of AI Mode <a href="https://www.insurancejournal.com/news/national/2026/12/17/896179.htm" rel="noopener">[Insurance Journal (National)]</a></div>
+      <div class="line">AI makes small firms cheaper to attack and raises the stakes for brokers - Insurance Business <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNEpSTUJyRzFTWlBWanAzcjFPUDJYRmJhbEhCQ3Z4Mkx5djhOeDhTZ3U1STR4RmJRMzI4TXVLZGxBZ1BWd2oxcDl2SFFTQ0tBZ2FyMjYyYUZiUHN4Rmd1dEoxUUFBdnJtMDNOV2hWbzFQeFk0NFo3b3ZNTHRRTkl1c3RkblJlUmktZV8wby03My1kT2stN2Iwck92b01CNUlYWm4xeUNHbUV4UlF1cG9Uc2VvTFpjR0lSVGNVeTg5Q0hBYjYxcldoOG1wOV9pUERl?oc=5" rel="noopener">[Insurance Business]</a></div>
+      <div class="line">Converge Raises $25 Million Series B To Scale AI-Driven Cyber Insurance Underwriting - Pulse 2.0 <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOazJhT2xONGdMVDZOMFAyajJ2UTJXa3E3b2VIdjBZY1RLcWFSdmdnRXpmcTZ2Y0hSSk1aYzBTdXRCV20xUGxiU2UtRHJEU1BZUkxvY1ljS1ZvQjMtQkh6dmJ3VU04N00wejBvNG00YXp3dTI5T0VDTUxDSkY5WjI1OTg0a3dMT2RRT0dob0RpQzFIMElGUVZHVUdsTzUzbWhHRmYzQVl3?oc=5" rel="noopener">[Pulse 2.0]</a></div>
+    </section>
+  </div>
+
+
+  <div class="pad"><footer>
+    <a href="./index.html">All editions</a><br>
+    Assembled from public RSS and news feeds, ranked by keyword scoring, written by Claude.
+    Every link points to the original publisher. Verify before you quote any figure in a deck.
+  </footer></div>
+</div>
+</body>
+</html>
