@@ -1,5 +1,11 @@
 [
  {
+  "file": "2027-01-01.html",
+  "date_iso": "2027-01-01",
+  "date_long": "Friday, 01 January 2027",
+  "verdict": "Automated analysis was unavailable for this run, so this is the ranked source list without commentary."
+ },
+ {
   "file": "2026-12-31.html",
   "date_iso": "2026-12-31",
   "date_long": "Thursday, 31 December 2026",
